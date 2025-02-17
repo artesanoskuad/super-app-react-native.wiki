@@ -1,11 +1,11 @@
 # Splash Screen - Validaciones y Redirecciones
 
-## 📌 Introducción
+## Introducción
 El Splash Screen es la primera pantalla que se muestra al iniciar la aplicación y su función principal es verificar ciertas condiciones antes de permitir el acceso del usuario. Esta pantalla incluye una animación Lottie con el logo del proyecto y un indicador de carga mientras se realizan las validaciones necesarias.
 
 ---
 
-## 📌 Validaciones Realizadas en el Splash Screen
+## Validaciones Realizadas en el Splash Screen
 Durante la visualización de la animación de carga, la aplicación ejecuta las siguientes validaciones de manera secuencial:
 
 ### **1. Verificar si existe una actualización forzada**
@@ -33,15 +33,15 @@ Una vez realizadas todas las validaciones, la aplicación decide a qué pantalla
 
 ---
 
-## 📌 Consideraciones Técnicas
-- 📌 **El tiempo mínimo de visualización del Splash Screen es de 3 segundos** para asegurar una transición fluida.
-- 📌 **Las validaciones se ejecutan en paralelo** para optimizar tiempos de carga.
-- 📌 **Se usará Redux o Context API para manejar el estado de la autenticación y la versión de la app.**
-- 📌 **Se implementará un sistema de logs** para registrar fallos en las validaciones.
+## Consideraciones Técnicas
+- **El tiempo mínimo de visualización del Splash Screen es de 3 segundos** para asegurar una transición fluida.
+- **Las validaciones se ejecutan en paralelo** para optimizar tiempos de carga.
+- **Se usará Redux o Context API para manejar el estado de la autenticación y la versión de la app.**
+- **Se implementará un sistema de logs** para registrar fallos en las validaciones.
 
 ---
 
-## 📌 Pendientes
+## Pendientes
 ✅ Implementar la animación Lottie en React Native.
 ✅ Definir los endpoints de backend para obtener la versión mínima y validar la autenticación.
 ✅ Configurar Redux para manejar el estado global de autenticación y seguridad.
