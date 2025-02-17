@@ -42,8 +42,8 @@ Una vez realizadas todas las validaciones, la aplicación decide a qué pantalla
 ---
 
 ## Pendientes
-✅ Implementar la animación Lottie en React Native.
-✅ Definir los endpoints de backend para obtener la versión mínima y validar la autenticación.
-✅ Configurar Redux para manejar el estado global de autenticación y seguridad.
-✅ Agregar pruebas unitarias para cada validación realizada en el Splash Screen.
-✅ Definir los estilos de la pantalla Splash según las guidelines de Android e iOS.
+- ✅ Implementar la animación Lottie en React Native.
+- ✅ Definir los endpoints de backend para obtener la versión mínima y validar la autenticación.
+- ✅ Configurar Redux para manejar el estado global de autenticación y seguridad.
+- ✅ Agregar pruebas unitarias para cada validación realizada en el Splash Screen.
+- ✅ Definir los estilos de la pantalla Splash según las guidelines de Android e iOS.
