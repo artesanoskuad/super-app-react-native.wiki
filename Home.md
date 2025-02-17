@@ -8,6 +8,7 @@ Esta wiki contiene la documentación del proyecto, incluyendo historias de usuar
 
 A continuación, se presentan las diferentes secciones que conforman la documentación del proyecto:
 
+- [Splash](Splash)
 - [Autenticación de Usuario](Autenticación-de-Usuario)
 - Otras secciones que se agregarán conforme avance el desarrollo.
 
