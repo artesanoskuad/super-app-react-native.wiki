@@ -1,7 +1,7 @@
 # Splash
 
 ## Introducción
-El Splash Screen es la primera pantalla que se muestra al iniciar la aplicación y su función principal es verificar ciertas condiciones antes de permitir el acceso del usuario. Esta pantalla incluye una animación Lottie con el logo del proyecto y un indicador de carga mientras se realizan las validaciones necesarias.
+El Splash es la primera pantalla que se muestra al iniciar la aplicación y su función principal es verificar ciertas condiciones antes de permitir el acceso del usuario. Esta pantalla incluye una animación Lottie con el logo del proyecto y un indicador de carga mientras se realizan las validaciones necesarias.
 
 ---
 
